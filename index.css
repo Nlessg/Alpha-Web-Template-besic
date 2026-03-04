@@ -1,0 +1,651 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "inter",Arial, Helvetica, sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+
+
+section{
+    scroll-margin-top: 5rem;  /* เวลา scroll มาหา element นี้ให้เผื่อพื้นที่ด้านบนไว้ 5rem */
+}
+
+
+/* <!-- ================= navlink ================= --> */
+.navbar{
+    height: 5rem;
+    background: linear-gradient(to right, #0b4786,#049de9,#0b4786);
+    position: fixed;
+    z-index: 1000;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar ul li{
+    padding: 1rem;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.navbar a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    padding: 10px;
+}
+
+.capcomlogo{
+    max-width: 200px;
+    height: 30px;
+}
+
+.social a{
+    border: 1px solid white;
+    border-radius: 50%;   
+}
+
+.social a:hover{
+    background-color: white;
+    color: black;
+}
+
+/* <!-- ================= home ================= --> */
+.background{
+    background-image: linear-gradient(to right, 
+            rgba(0,0,0,0.70) 0%, 
+            rgba(0,0,0,0.6) 20%, 
+            rgba(0,0,0,0.2) 60%, 
+            rgba(0,0,0,0) 100%),
+    url("bg/bg-ice.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+.main-content{
+    padding-left: 6rem;
+    padding-top: 8rem;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.hero-content{
+    width: 600px;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero-content .info{
+    padding-top: 1.5rem;
+    color: white;
+    text-align: center;
+    line-height: 1.8;
+    animation: fadeIn 2s ease forwards;
+    margin-top: 30px;
+}
+
+.mhwiceborne-bg{
+    max-height: 100%;
+    width: 600px;
+    opacity: 0;                 /* เริ่มต้นมองไม่เห็น */
+    animation: fadeIn 2.5s ease forwards;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px); /* ลอยขึ้นนิดนึง ดู cinematic */
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ===== btntrailer =====  */
+.btntrailer{
+    padding-top: 6rem;
+}
+
+.btntrailer .btn{
+    width: 200px;
+    height: 50px;
+    border: 2px solid #049de9;
+    background: none;
+    color: white;
+    cursor: pointer;
+    font-weight: 600;
+    border-radius: 25px;
+
+    animation: fadeIn 1.8s ease forwards;
+}
+
+.btntrailer .btn:hover{
+    background: linear-gradient(to right, #0b4786,#049de9,#0b4786);
+    border: none;
+}
+
+/* ===== video =====  */
+.video-modal{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    display: none;                     /* ซ่อนก่อน */
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.video-content{
+    position: relative;
+    width: 70%;
+    max-width: 900px;
+}
+
+.game-video{
+    width: 100%;
+}
+
+/* <!-- ================= story ================= --> */
+#story{
+    background-color: #080808;
+}
+
+.content{
+    color: white;
+}
+
+.content .about-game{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    /* border: 1px solid red; */
+    width: 100%;
+    height: 300px;
+}
+
+.about-game h3{
+    font-size: 35px;
+}
+
+.about-game .info{
+    padding-top: 18px;
+    text-align: center;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.select-story{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-bottom: 5rem;
+    /* border: 1px solid red; */
+
+}
+
+
+.select-story h2{
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    height: 50px;
+    width: 180px;
+
+    /* text-align: center; */
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    background: #049de9;
+    color: white;
+
+    /* เงาขาวด้านหลัง */
+    box-shadow: 5px 5px 0 #ffffff;
+}
+
+.select-story .main-image{
+    display: flex;
+    flex-direction: column;
+}
+
+.select-story img{
+    max-width: 100%;
+    width: 1100px;
+
+}
+
+.main-image{
+    /* display: grid; */
+    gap: 50px;
+}
+
+.main-image img{
+    /* border-radius: 10px; */
+    border: 2px solid rgb(49, 49, 49);
+    filter: brightness(60%);   /* ปกติให้มืด */
+    transition: 0.3s;          /* ทำให้เปลี่ยนแบบนุ่ม ๆ */
+}
+
+.main-image img:hover{
+    filter: brightness(100%);  /* ตอนชี้เม้าสว่างปกติ */
+}
+
+
+/* <!-- ================= NEW REGION ================= --> */
+#new-region{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+    background-color: #080808;
+    padding-top: 3rem;
+}
+
+#new-region h2{
+    text-align: center;
+    /* padding-bottom: 5rem; */
+    background: #049de9;
+    color: white;
+
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    width: 200px;
+    height: 50px;
+    /* เงาขาวด้านหลัง */
+    box-shadow: 5px 5px 0 #ffffff;
+}
+
+
+#new-region .title{
+    margin-bottom: 5rem;
+}
+
+/* ===== slideshow =====  */
+.mySlides{
+    display: none;
+}
+
+.mySlides img{
+    border-radius: 15px;
+}
+
+.slideshow-container{
+    max-width: 100%;
+    position: relative;
+    margin: auto;
+
+    /* border-radius: 15px; */
+    /* border: 2px solid rgb(49, 49, 49); */
+}
+
+.prev, .next{
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    /* width: auto; */
+    /* margin-top: -22px; */
+    width: 40px;
+    height: 40px;
+    border-radius:50%;
+
+    display:flex;              /* สำคัญมาก */
+    justify-content:center;
+    align-items:center; 
+
+    padding: 0 15px;
+    color: rgb(0, 0, 0);
+    background: rgba(255, 255, 255, 0.5); /* 0.5 = ความโปร่งใส */
+
+    margin: 0 15px;
+}
+
+.prev:hover, .next:hover {
+    background-color: white;
+}
+
+.next{
+    right: 0;
+}
+
+.dot {
+    cursor: pointer;
+    height: 12px;
+    width: 12px;
+    margin: 0 5px;
+    background-color: #000000;
+    /* border-radius: 50%; */
+    border: 1px solid white;
+    display: inline-block;
+    /* transition: background-color 0.6s ease; */
+}
+
+.active, .dot:hover {
+    background-color: #ffffff;
+}
+
+/* ===== card ===== */
+.card{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 คอลัมน์ */
+    gap: 30px; /* ระยะห่าง */
+    padding: 5rem 0;
+
+}
+
+.card .box img{
+    width:100%;
+    height:200px;        /* กำหนดความสูงส่วนบน */
+    object-fit: cover;   /* ทำให้ภาพเต็มกรอบ */
+    display:block;
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    border: 2.5px solid #10151C;
+    width: 350px;
+    height: 500px;
+
+}
+
+.box button{
+    margin-top:auto;      /* ดันปุ่มลงล่าง */
+    align-self:flex-start; /* ให้อยู่ซ้าย */
+    background:#049de9;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    cursor:pointer;
+
+    font-weight: 600;
+}
+
+.box > div{
+    padding:20px;
+    display:flex;
+    flex-direction:column;
+    flex:1; /* ให้เนื้อหากินพื้นที่ทั้งหมด */
+}
+
+
+.box h3{
+    padding-top: 15px;
+    padding-left: 1px;
+    color: white;
+}
+
+.box p{
+    padding-top: 20px;
+    color: rgb(202, 202, 202);   
+}
+
+/* <!-- ================= NEW MONSTERS ================= --> */
+#new-monsters{
+    /* min-height: 100vh; */
+    background-color: #e6e6e6;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    background-color: #080808;
+    padding: 5rem 8rem;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    border-top: 2px solid #049de9;
+    border-bottom: 2px solid #049de9;
+}
+
+#new-monsters h2{
+    /* padding: 5rem; */
+    text-align: center;
+
+    
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    
+    background: #049de9;
+    color: white;
+    
+    padding: 12px 0;
+    width: 300px;
+    
+    box-shadow: 5px 5px 0 #ffffff;
+    /* border: 1px solid red; */
+}
+
+.monster-layout{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 5rem;
+    gap: 3rem;
+}
+
+#middle-monster img{
+    max-width: 100%;
+    height: auto;
+    width: 800px;
+
+    border: 2px solid rgb(49, 49, 49);
+}
+
+.info-left{
+    width: 450px;
+    height: 500px;
+    /* border: 1px solid red; */
+    text-align: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    color: white;
+}
+
+.info-left h3{
+    margin-bottom: 2rem;
+}
+
+.info-left p{
+    line-height: 1.5;
+}
+
+.info-left .btn-more{
+    margin-top: 2rem;
+    padding: 12px 15px;
+    text-decoration: none;
+    color: white;
+
+    /* border: 1px solid red; */
+    background: #049de9;
+}
+
+#new,
+#comeback{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+/* button */
+.monster-icons{
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+
+    border: 2px solid rgb(49, 49, 49);
+}
+
+.monster-icons img{
+    width: 70px;
+    transition: 0.3s;
+}
+
+.monster-icons:hover img{
+    transform: scale(1.1);
+}
+
+.monster-icons:hover{
+    border-color: #049de9;
+}
+
+
+/* <!-- ================= purchase ================= --> */
+#purchase{
+    background-color: #080808;
+    padding: 5rem 0;
+}
+
+.purchase-card{
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 0 2rem;
+}
+
+/* ===== TITLE ===== */
+.purchase-card h2{
+    align-self: center;
+    background: #049de9;
+    color: white;
+    padding: 0.8rem 2rem;
+    box-shadow: 5px 5px 0 #ffffff;
+}
+
+/* ===== CARD ===== */
+.game-card{
+    display: flex;
+    gap: 2rem;
+    background-color: #10151C;
+    border: 2px solid rgb(49, 49, 49);
+    padding: 1.5rem;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.game-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+/* ===== IMAGE ===== */
+.card-image img{
+    width: 220px;
+    height: auto;
+    display: block;
+}
+
+/* ===== CONTENT ===== */
+.card-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+}
+
+/* header */
+.card-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+
+.card-header i{
+    font-size: 26px;
+}
+
+/* description */
+.game-card p{
+    color: rgb(192, 192, 192);
+    margin: 1rem 0;
+    line-height: 1.5;
+}
+
+/* ===== BUTTONS ===== */
+.card-actions{
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn-view,
+.btn-buy{
+    height: 40px;
+    width: 120px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-buy{
+    background: linear-gradient(to right, #75B022,#588A1B);
+}
+
+.btn-view{
+    background: linear-gradient(to right, #3CA1F0,#2665D2);
+}
+
+.btn-buy:hover{
+    background: #75B022;
+}
+
+.btn-view:hover{
+    background: #3CA1F0;
+}
+
+
+/* burger meu */
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px){
+    .game-card{
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .card-image img{
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .card-actions{
+        justify-content: center;
+    }
+}

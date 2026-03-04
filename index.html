@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monster Hunter World: Iceborne Alpha</title>
+
+
+    <!-- ================= CSS ================= -->
+    <link rel="stylesheet" href="index.css">
+    
+    <!-- ================= font awesome library ================= -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- ================= google font icon ================= -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+
+</head>
+<body>
+    <header>
+        <nav class="navbar"> 
+            <img src="logo/capcom_logo.png" alt="" class="capcomlogo">
+            
+            <ul class="navlink">
+                <li><a href="#home">HOME</a></li>
+                <li><a href="#story">STORY</a></li>
+                <li><a href="#new-region">NEW REGION</a></li>
+                <li><a href="#new-monsters">NEW MONSTERS</a></li>
+                <li><a href="#purchase">PURCHASE</a></li>
+            </ul>            
+            <ul class="social">
+                <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-x-twitter"></i></a></li>
+                <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="background">
+        <div class="main-content">
+            <img src="logo/logo_iceborne_bk.png" alt="mhwiceborne-bg" class="mhwiceborne-bg">
+            
+            <div class="hero-content"> 
+                <p class="info">Monster Hunter World: Iceborne is an online hunting action game for the PlayStation 4 and Xbox One gaming platforms, 
+                    and the Expansion Pack DLC for Monster Hunter: World. Unlike previous expanded releases, 
+                    Iceborne can be purchased as either a re-release including the base game or a downloadable addon for those that already own Monster Hunter: World.
+                </p>               
+                
+                <div class="btntrailer">               
+                    <button class="btn trailer">WATCH TRAILER</button> 
+                </div>                 
+                <div class="video-modal">
+                    <div class="video-content">
+                        <span class="close-video"></span>
+                    
+                        <video class="game-video" controls>
+                            <source src="video/Monster Hunter World_ Iceborne - Gameplay Reveal Trailer _ PS4.mp4" type="video/mp4">
+                        </video>  
+                    </div>
+                </div>              
+            </div>
+        </div>
+    </section>
+    
+    <section id="story">
+        <div class="content">
+            <div class="about-game">
+                <h3>About Iceborne</h3>
+                <p class="info">Monster Hunter World: Iceborne is the massive expansion DLC for Monster Hunter: World. The expansion was released as paid DLC, <br>
+                    as well as a physical edition that includes the base game similar to past expansions.
+                </p>
+            </div>
+        </div>
+        
+        <div class="select-story">
+            <h2>STORY</h2>
+            
+            <div class="main-image">
+                <a href="#"><img src="bg/bg-8.jpg" alt=""></a>
+                <a href="#"><img src="bg/bg-9.png" alt=""></a>
+            </div>             
+        </div>
+    </section>
+
+    <section id="new-region">
+        <div class="title">
+            <h2>NEW REGION</h2>
+        </div>
+        
+        <div class="slideshow">
+            <div class="slideshow-container">                               
+                <div class="mySlides fade">   
+                    <img src="bg/New region/img_01_01.jpg" alt="">                    
+                </div>
+
+                <div class="mySlides fade">   
+                    <img src="bg/New region/img_02_01.jpg" alt="">
+                </div>
+
+                <div class="mySlides fade">   
+                    <img src="bg/New region/img_02_02.jpg" alt="">
+                </div>
+                
+                <a class="prev" onclick="plusSlides(-1)"><span class="material-symbols-outlined">keyboard_arrow_left</span></a> 
+                <a class="next" onclick="plusSlides(1)"><span class="material-symbols-outlined">keyboard_arrow_right</span></a> 
+                        
+            </div>
+            <br>
+            <div style="text-align:center">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>                                   
+        </div>   
+       
+        <div class="card">
+            <div class="box">
+                <img src="bg/card/MHWI-Seliana_Artwork_001.webp" alt="">
+                <div>
+                    <h3>Seliana</h3>
+                    <p>Seliana is a settlement introduced in Monster Hunter World: Iceborne. 
+                        It serves as the base of operations during the investigation of the Hoarfrost Reach.</p>
+
+                    <button>View More</button>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="bg/card/MHWI-Hoarfrost_Reach_Artwork_002.webp" alt="">
+                <div>
+                    <h3>Hoarfrost Reach</h3>
+                    <p>The Hoarfrost Reach is a cold, inhospitable area first introduced in Monster Hunter World: Iceborne. 
+                        This snow-covered region may look too hostile to survive in, but it's teeming with unique endemic life.
+                    </p>
+
+                    <button>View More</button>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="bg/card/Origin_Isle.webp" alt="">
+                <div>
+                    <h3>Origin Isle</h3>
+                    <p>The Origin Isle is an area first introduced in Monster Hunter World: Iceborne. 
+                        It is the battle arena reserved for the final boss, Shara Ishvalda, 
+                        in addition to a special story encounter with Ruiner Nergigante.
+                    </p>
+
+                    <button>View More</button>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="bg/card/Secluded-valley-mhwi.webp" alt="">
+                <div>
+                    <h3>Secluded Valley</h3>
+                    <p>The location consists of three areas where you fight Safi'jiiva.</p>
+
+                    <button>View More</button>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="bg/card/Guiding-lands-mhwi.webp" alt="">
+                <div>
+                    <h3>Guiding Lands</h3>
+                    <p>The Guiding Lands  is a mysterious area first introduced in Monster Hunter World: Iceborne. 
+                        This area, a mishmash of features from the Ancient Forest, 
+                        Wildspire Waste, Coral Highlands, Rotten Vale, Elder's Recess, and Hoarfrost Reach
+                    </p>
+
+                    <button>View More</button>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="bg/card/MHWI-Seliana_Supply_Cache_Screenshot_001.webp" alt="">
+                <div>
+                    <h3>Seliana Supply Cache</h3>
+                    <p>The Seliana Supply Cache is an area first introduced in Monster Hunter World: Iceborne.</p>
+
+                    <button>View More</button>
+                </div>
+            </div>
+        </div>          
+    </section>
+
+    
+    <section id="new-monsters">
+        <h2>MONSTERS</h2>
+        
+        <div class="monster-layout">
+            <div class="info-left">
+                <h3 id="title-monster">Velkhana</h3>
+                <p id="desc">An elder dragon said to freeze all in its path. According to legend, it can control the cold, 
+                    and use its freezing breath to conjure massive spires of ice out of nowhere.
+                </p>
+
+                <a href="#" class="btn-more">View More</a>
+            </div>
+
+            <div id="middle-monster">
+                <img src="by-type/new-monsters/New-folder/Velkhana.webp" alt="">
+            </div>
+
+            <div class="select-right">
+                <div id="new">
+                    <button class="monster-icons">
+                        <img src="by-type/new-monsters/Velkhana_Icon.webp" alt="">
+                    </button>
+                    <button class="monster-icons">
+                        <img src="by-type/new-monsters/MHWI-Namielle_Icon.webp" alt="">
+                    </button>
+                    <button class="monster-icons">
+                        <img src="by-type/new-monsters/MHWI-Shara_Ishvalda_Icon.webp" alt="">
+                    </button>
+                </div>
+                <br>
+                <div id="comeback">
+                    <button class="monster-icons">
+                        <img src="by-type/comeback-monsters/MHWI-Rajang_Icon.webp" alt="">
+                    </button>
+                    <button class="monster-icons">
+                        <img src="by-type/comeback-monsters/MHWI-Yian_Garuga_Icon.webp" alt="">
+                    </button>
+                    <button class="monster-icons">
+                        <img src="by-type/comeback-monsters/MHWI-Zinogre_Icon.webp" alt="">
+                    </button>
+                </div>
+            </div>
+        </div>  
+    </section>
+
+    
+    <section id="purchase">
+        <div class="purchase-card">
+            <h2>PURCHASE</h2>
+
+            <div class="game-card">
+                
+                <div class="card-image">
+                    <img src="purchase/Monster-Hunter-World-Iceborne.jpg" alt="Monster Hunter World Iceborne">
+                </div>
+                
+                <div class="card-content">                    
+                    <div class="card-header">
+                        <h4>Buy Monster Hunter World: Iceborne</h4>
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+                                  
+                    <p class="game-description"></p>                             
+                    
+                    <div class="card-actions">
+                        <button class="btn-view">View Info</button>
+                        <button class="btn-buy">฿810.00</button>  
+                     </div>               
+                </div>    
+            </div>
+
+            <div class="game-card">
+                
+                <div class="card-image">
+                    <img src="purchase/Monster-Hunter-World-Iceborne-Digital-Deluxe.jpg" alt="Monster Hunter World Iceborne Digital Deluxe">
+                </div>
+                
+                <div class="card-content">                    
+                    <div class="card-header">
+                        <h4>Buy Monster Hunter World Iceborne Digital Deluxe</h4>
+                        <i class="fa-brands fa-microsoft"></i>
+
+                    </div>
+                                  
+                    <p class="game-description">
+                        Includes 2 items: Monster Hunter World: Iceborne, Monster Hunter World: Iceborne Deluxe Kit, Iceborne Digital Deluxe
+                    </p>
+                    
+                    <div class="card-actions">
+                        <button class="btn-view">View Info</button>
+                        <button class="btn-buy">฿1,360.00</button>  
+                    </div>            
+                </div>    
+            </div>
+
+
+            <div class="game-card">
+                
+                <div class="card-image">
+                    <img src="purchase/Monster-Hunter-World-Iceborne-Master-Edition.jpg" alt="Monster Hunter World Iceborne Master Edition">
+                </div>
+                
+                <div class="card-content">                    
+                    <div class="card-header">
+                        <h4>Buy Monster Hunter World: Iceborne Master Edition</h4>
+                        <i class="fa-brands fa-microsoft"></i>
+
+                    </div>
+                                  
+                    <p class="game-description">
+                        Includes 2 items: Monster Hunter World: Iceborne, Monster Hunter: World, Iceborne Master Edition
+                    </p>
+                    
+                    <div class="card-actions">
+                        <button class="btn-view">View Info</button>
+                        <button class="btn-buy">฿1,630.00</button>  
+                    </div>            
+                </div>    
+            </div>
+
+
+            <div class="game-card">
+                
+                <div class="card-image">
+                    <img src="purchase/Monster-Hunter-World-Iceborne-Master-Edition-Digital-Deluxe.jpg" alt="Monster Hunter World Iceborne Master Edition Digital Deluxe">
+                </div>
+                
+                <div class="card-content">                    
+                    <div class="card-header">
+                        <h4>Buy Monster Hunter World: Iceborne Master Edition Digital Deluxe</h4>
+                        <i class="fa-brands fa-microsoft"></i>
+                    </div>
+                                  
+                    <p class="game-description">
+                        Includes 3 items: Monster Hunter World: Iceborne, Monster Hunter: World, Iceborne Master Edition, Monster Hunter World: Iceborne Deluxe Kit, Iceborne Master Edition Digital Deluxe
+                    </p>
+                    
+                    <div class="card-actions">
+                        <button class="btn-view">View Info</button>
+                        <button class="btn-buy">฿1,900.00</button>  
+                    </div>            
+                </div>    
+            </div>
+        </div>
+    </section>
+    
+    
+    <script src="index.js"></script>
+</body>
+</html>
